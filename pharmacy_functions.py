@@ -21,7 +21,7 @@ DRUG_DB = {
     "metoprolol": {"name": "Metoprolol Tartrate", "price": 7.25,
                    "description": "Beta-blocker for hypertension and heart rhythm disorders", "quantity": 30},
     "sertraline": {"name": "Sertraline Hydrochloride", "price": 13.75,
-                   "description": "Selective serotonin reuptake inhibitor for depression and anxiety", "quantity": 30}
+                   "description": "Selective serotonin reuptake inhibitor for depression and anxiety", "quantity": 30} 
 }
 
 
