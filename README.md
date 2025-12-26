@@ -7,4 +7,4 @@ Get drug information (description, pricing, availability)
 
 Place prescription orders with name verification and confirmation
 
-Look up existing orders by order ID
+Look up existing orders by order "ID"
